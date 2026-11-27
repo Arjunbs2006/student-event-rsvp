@@ -1,0 +1,27 @@
+{
+  "name": "ventryx",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Ventryx (Venue + Entry + Matrix) — Campus Event RSVP, Role-Based Auth & Cryptographic Digital Pass System",
+  "scripts": {
+    "start": "node backend/server.js",
+    "server": "node backend/server.js",
+    "backend": "npm run dev --prefix backend",
+    "client": "npm run dev --prefix frontend",
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ventryx",
+    "rsvp",
+    "qr-code",
+    "jwt",
+    "rbac",
+    "gate-scanner",
+    "campus-events"
+  ],
+  "author": "Arjun BS",
+  "license": "MIT"
+}
